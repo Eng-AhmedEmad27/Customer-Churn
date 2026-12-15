@@ -7,7 +7,7 @@ from imblearn.over_sampling import SMOTE
 
 
 def get_data(path="cleaned_data.csv", test_size=0.2, seed=42):
-    """Load cleaned data and return model-ready train/test sets.
+    """Load cleaned data and return model-ready train/test sets...
 
     Steps: split -> impute -> clip outliers -> one-hot encode -> scale -> SMOTE.
     Everything is fitted on the TRAIN set only (no data leakage).
